@@ -1,0 +1,6 @@
+testMode: property
+testLimit: 200000
+seqLen: 60
+shrinkLimit: 5000
+maxTimeDelay: 43200
+maxBlockDelay: 1000
