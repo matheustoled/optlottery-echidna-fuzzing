@@ -1,0 +1,24 @@
+[2026-12-11 21:46:32.06] Compiling `Test19_InvScheduleOrdered.sol`... WARNING: slither not found. Echidna uses Slither (https://github.com/crytic/slither) to perform source analysis, which makes fuzzing more effective. You should install it with 'pip3 install slither-analyzer --user'
+Done! (0.420485736s)
+Analyzing contract: /home/matheus/Sapienza/SSA/lottery/Test19_InvScheduleOrdered.sol:TestInvScheduleOrdered
+[2026-12-11 21:46:32.83] [Worker 3] New coverage: 8597 instr, 3 contracts, 1 seqs in corpus
+[2026-12-11 21:46:32.84] [Worker 2] New coverage: 8597 instr, 3 contracts, 2 seqs in corpus
+[2026-12-11 21:46:32.84] [Worker 1] New coverage: 8610 instr, 3 contracts, 3 seqs in corpus
+[2026-12-11 21:46:32.84] [Worker 0] New coverage: 8610 instr, 3 contracts, 4 seqs in corpus
+[2026-12-11 21:46:32.93] [Worker 2] New coverage: 8616 instr, 3 contracts, 5 seqs in corpus
+[2026-12-11 21:46:33.13] [Worker 1] New coverage: 8649 instr, 3 contracts, 6 seqs in corpus
+[2026-12-11 21:46:33.13] [Worker 2] New coverage: 8649 instr, 3 contracts, 7 seqs in corpus
+[2026-12-11 21:46:33.18] [Worker 0] New coverage: 8652 instr, 3 contracts, 8 seqs in corpus
+[2026-12-11 21:47:43.80] [Worker 2] Test limit reached. Stopping.
+[2026-12-11 21:47:43.95] [Worker 0] Test limit reached. Stopping.
+[2026-12-11 21:47:44.05] [Worker 1] Test limit reached. Stopping.
+[2026-12-11 21:47:44.39] [Worker 3] Test limit reached. Stopping.
+echidna_schedule_ordered: passing
+
+
+Unique instructions: 8652
+Unique codehashes: 3
+Corpus size: 8
+Seed: 4429064556907471939
+Total calls: 200147
+

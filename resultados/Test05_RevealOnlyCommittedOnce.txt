@@ -1,0 +1,29 @@
+[2026-12-11 21:41:02.65] Compiling `Test05_RevealOnlyCommittedOnce.sol`... WARNING: slither not found. Echidna uses Slither (https://github.com/crytic/slither) to perform source analysis, which makes fuzzing more effective. You should install it with 'pip3 install slither-analyzer --user'
+Done! (0.437887796s)
+Analyzing contract: /home/matheus/Sapienza/SSA/lottery/Test05_RevealOnlyCommittedOnce.sol:TestRevealOnlyCommittedOnce
+[2026-12-11 21:41:03.21] [Worker 3] Test echidna_reveal_only_committed_once_in_phase falsified!
+  Call sequence:
+TestRevealOnlyCommittedOnce.revealHonest(255) Time delay: 38031 seconds Block delay: 729
+
+[2026-12-11 21:41:03.37] [Worker 1] New coverage: 8611 instr, 3 contracts, 1 seqs in corpus
+[2026-12-11 21:41:03.37] [Worker 1] Test limit reached. Stopping.
+[2026-12-11 21:41:03.37] [Worker 2] New coverage: 8611 instr, 3 contracts, 2 seqs in corpus
+[2026-12-11 21:41:03.37] [Worker 2] Test limit reached. Stopping.
+[2026-12-11 21:41:03.38] [Worker 0] New coverage: 8611 instr, 3 contracts, 3 seqs in corpus
+[2026-12-11 21:41:03.38] [Worker 0] Test limit reached. Stopping.
+[2026-12-11 21:41:03.38] [Worker 3] New coverage: 8611 instr, 3 contracts, 4 seqs in corpus
+[2026-12-11 21:41:03.43] [Worker 3] Test limit reached. Stopping.
+echidna_reveal_only_committed_once_in_phase: failed!💥  
+  Call sequence:
+    TestRevealOnlyCommittedOnce.revealHonest(0)
+
+Traces: 
+
+
+
+Unique instructions: 8611
+Unique codehashes: 3
+Corpus size: 4
+Seed: 1332196716170861537
+Total calls: 244
+

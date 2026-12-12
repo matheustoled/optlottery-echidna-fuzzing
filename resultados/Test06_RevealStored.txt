@@ -1,0 +1,23 @@
+[2026-12-11 21:41:03.47] Compiling `Test06_RevealStored.sol`... WARNING: slither not found. Echidna uses Slither (https://github.com/crytic/slither) to perform source analysis, which makes fuzzing more effective. You should install it with 'pip3 install slither-analyzer --user'
+Done! (0.401472195s)
+Analyzing contract: /home/matheus/Sapienza/SSA/lottery/Test06_RevealStored.sol:TestRevealStored
+[2026-12-11 21:41:04.12] [Worker 0] New coverage: 8614 instr, 3 contracts, 1 seqs in corpus
+[2026-12-11 21:41:04.12] [Worker 1] New coverage: 8614 instr, 3 contracts, 2 seqs in corpus
+[2026-12-11 21:41:04.12] [Worker 2] New coverage: 8614 instr, 3 contracts, 3 seqs in corpus
+[2026-12-11 21:41:04.14] [Worker 3] New coverage: 8614 instr, 3 contracts, 4 seqs in corpus
+[2026-12-11 21:41:04.28] [Worker 1] New coverage: 8651 instr, 3 contracts, 5 seqs in corpus
+[2026-12-11 21:41:04.30] [Worker 2] New coverage: 8651 instr, 3 contracts, 6 seqs in corpus
+[2026-12-11 21:41:04.55] [Worker 3] New coverage: 8657 instr, 3 contracts, 7 seqs in corpus
+[2026-12-11 21:42:08.65] [Worker 2] Test limit reached. Stopping.
+[2026-12-11 21:42:08.67] [Worker 0] Test limit reached. Stopping.
+[2026-12-11 21:42:08.85] [Worker 3] Test limit reached. Stopping.
+[2026-12-11 21:42:09.02] [Worker 1] Test limit reached. Stopping.
+echidna_reveal_stored: passing
+
+
+Unique instructions: 8657
+Unique codehashes: 3
+Corpus size: 7
+Seed: 3017310789515964576
+Total calls: 200067
+

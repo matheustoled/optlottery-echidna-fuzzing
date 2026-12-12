@@ -1,0 +1,43 @@
+[2026-12-11 21:46:28.93] Compiling `Test17_InvRevealedHasCommit.sol`... WARNING: slither not found. Echidna uses Slither (https://github.com/crytic/slither) to perform source analysis, which makes fuzzing more effective. You should install it with 'pip3 install slither-analyzer --user'
+Done! (0.413951347s)
+Analyzing contract: /home/matheus/Sapienza/SSA/lottery/Test17_InvRevealedHasCommit.sol:TestInvRevealedHasCommit
+[2026-12-11 21:46:29.45] [Worker 0] Test echidna_revealed_has_commit falsified!
+  Call sequence:
+TestInvRevealedHasCommit.revealWrong(88,42566693721694277450656800853412950868549018317399873536978701118556705478277) Time delay: 134 seconds Block delay: 227
+
+[2026-12-11 21:46:29.45] [Worker 2] Test echidna_revealed_has_commit falsified!
+  Call sequence:
+TestInvRevealedHasCommit.revealHonest(251) Time delay: 134 seconds Block delay: 728
+
+[2026-12-11 21:46:29.45] [Worker 1] Test echidna_revealed_has_commit falsified!
+  Call sequence:
+TestInvRevealedHasCommit.revealWrong(198,115792089237316195423570985008687907853269984665640564039457584007913129639935) Time delay: 6697 seconds Block delay: 735
+
+[2026-12-11 21:46:29.64] [Worker 2] New coverage: 8648 instr, 3 contracts, 1 seqs in corpus
+[2026-12-11 21:46:29.64] [Worker 2] Test limit reached. Stopping.
+[2026-12-11 21:46:29.64] [Worker 3] New coverage: 8648 instr, 3 contracts, 2 seqs in corpus
+[2026-12-11 21:46:29.64] [Worker 3] Test limit reached. Stopping.
+[2026-12-11 21:46:29.65] [Worker 0] New coverage: 8648 instr, 3 contracts, 3 seqs in corpus
+[2026-12-11 21:46:29.65] [Worker 0] Test limit reached. Stopping.
+[2026-12-11 21:46:29.65] [Worker 1] New coverage: 8648 instr, 3 contracts, 4 seqs in corpus
+[2026-12-11 21:46:31.04] [Worker 1] Test limit reached. Stopping.
+echidna_revealed_has_commit: failed!💥  
+  Call sequence:
+    TestInvRevealedHasCommit.revealWrong(0,0)
+
+Traces: 
+call ExposedLottery::getRevealedLength()() (/home/matheus/Sapienza/SSA/lottery/Test17_InvRevealedHasCommit.sol:7)
+ └╴← (1)
+call ExposedLottery::getRevealed(uint256)(0) (/home/matheus/Sapienza/SSA/lottery/Test17_InvRevealedHasCommit.sol:9)
+ └╴← (Player)
+call ExposedLottery::getCommit(address)(Player) (/home/matheus/Sapienza/SSA/lottery/Test17_InvRevealedHasCommit.sol:9)
+ └╴← («»)
+
+
+
+Unique instructions: 8648
+Unique codehashes: 3
+Corpus size: 4
+Seed: 7942201375129188182
+Total calls: 244
+
