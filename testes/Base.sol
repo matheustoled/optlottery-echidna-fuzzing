@@ -1,6 +1,6 @@
 pragma solidity ^0.8.22;
 
-import "./OptLottery.sol";
+import "../OptLottery.sol";
 
 contract ExposedLottery is OptLottery {
     constructor(uint p) OptLottery(p) {}

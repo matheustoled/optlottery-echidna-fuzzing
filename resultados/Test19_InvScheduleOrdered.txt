@@ -1,24 +1,30 @@
-[2026-12-11 21:46:32.06] Compiling `Test19_InvScheduleOrdered.sol`... WARNING: slither not found. Echidna uses Slither (https://github.com/crytic/slither) to perform source analysis, which makes fuzzing more effective. You should install it with 'pip3 install slither-analyzer --user'
-Done! (0.420485736s)
-Analyzing contract: /home/matheus/Sapienza/SSA/lottery/Test19_InvScheduleOrdered.sol:TestInvScheduleOrdered
-[2026-12-11 21:46:32.83] [Worker 3] New coverage: 8597 instr, 3 contracts, 1 seqs in corpus
-[2026-12-11 21:46:32.84] [Worker 2] New coverage: 8597 instr, 3 contracts, 2 seqs in corpus
-[2026-12-11 21:46:32.84] [Worker 1] New coverage: 8610 instr, 3 contracts, 3 seqs in corpus
-[2026-12-11 21:46:32.84] [Worker 0] New coverage: 8610 instr, 3 contracts, 4 seqs in corpus
-[2026-12-11 21:46:32.93] [Worker 2] New coverage: 8616 instr, 3 contracts, 5 seqs in corpus
-[2026-12-11 21:46:33.13] [Worker 1] New coverage: 8649 instr, 3 contracts, 6 seqs in corpus
-[2026-12-11 21:46:33.13] [Worker 2] New coverage: 8649 instr, 3 contracts, 7 seqs in corpus
-[2026-12-11 21:46:33.18] [Worker 0] New coverage: 8652 instr, 3 contracts, 8 seqs in corpus
-[2026-12-11 21:47:43.80] [Worker 2] Test limit reached. Stopping.
-[2026-12-11 21:47:43.95] [Worker 0] Test limit reached. Stopping.
-[2026-12-11 21:47:44.05] [Worker 1] Test limit reached. Stopping.
-[2026-12-11 21:47:44.39] [Worker 3] Test limit reached. Stopping.
+[2026-12-12 12:18:31.07] Compiling `testes/Test19_InvScheduleOrdered.sol`... WARNING: slither not found. Echidna uses Slither (https://github.com/crytic/slither) to perform source analysis, which makes fuzzing more effective. You should install it with 'pip3 install slither-analyzer --user'
+Done! (0.459568156s)
+Analyzing contract: /home/matheus/Sapienza/SSA/lottery/testes/Test19_InvScheduleOrdered.sol:TestInvScheduleOrdered
+[2026-12-12 12:18:31.81] [Worker 0] New coverage: 7267 instr, 3 contracts, 1 seqs in corpus
+[2026-12-12 12:18:31.81] [Worker 1] New coverage: 7267 instr, 3 contracts, 2 seqs in corpus
+[2026-12-12 12:18:31.84] [Worker 3] New coverage: 7267 instr, 3 contracts, 3 seqs in corpus
+[2026-12-12 12:18:31.84] [Worker 2] New coverage: 7267 instr, 3 contracts, 4 seqs in corpus
+[2026-12-12 12:18:31.89] [Worker 0] New coverage: 7829 instr, 3 contracts, 5 seqs in corpus
+[2026-12-12 12:18:31.95] [Worker 3] New coverage: 8133 instr, 3 contracts, 6 seqs in corpus
+[2026-12-12 12:18:31.96] [Worker 1] New coverage: 8133 instr, 3 contracts, 7 seqs in corpus
+[2026-12-12 12:18:32.02] [Worker 2] New coverage: 8166 instr, 3 contracts, 8 seqs in corpus
+[2026-12-12 12:18:32.47] [Worker 2] New coverage: 8169 instr, 3 contracts, 9 seqs in corpus
+[2026-12-12 12:18:32.53] [Worker 2] New coverage: 8634 instr, 3 contracts, 10 seqs in corpus
+[2026-12-12 12:18:33.00] [Worker 2] New coverage: 8637 instr, 3 contracts, 11 seqs in corpus
+[2026-12-12 12:18:39.43] [Worker 2] New coverage: 9174 instr, 3 contracts, 12 seqs in corpus
+[2026-12-12 12:18:39.88] [Worker 2] New coverage: 9177 instr, 3 contracts, 13 seqs in corpus
+[2026-12-12 12:18:43.37] [Worker 2] New coverage: 9180 instr, 3 contracts, 14 seqs in corpus
+[2026-12-12 12:19:18.22] [Worker 1] Test limit reached. Stopping.
+[2026-12-12 12:19:18.45] [Worker 0] Test limit reached. Stopping.
+[2026-12-12 12:19:18.45] [Worker 3] Test limit reached. Stopping.
+[2026-12-12 12:19:18.48] [Worker 2] Test limit reached. Stopping.
 echidna_schedule_ordered: passing
 
 
-Unique instructions: 8652
+Unique instructions: 9180
 Unique codehashes: 3
-Corpus size: 8
-Seed: 4429064556907471939
-Total calls: 200147
+Corpus size: 14
+Seed: 6489928622839135545
+Total calls: 200095
 

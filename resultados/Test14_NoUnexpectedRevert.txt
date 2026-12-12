@@ -1,67 +1,32 @@
-[2026-12-11 21:44:52.94] Compiling `Test14_NoUnexpectedRevert.sol`... WARNING: slither not found. Echidna uses Slither (https://github.com/crytic/slither) to perform source analysis, which makes fuzzing more effective. You should install it with 'pip3 install slither-analyzer --user'
-Done! (0.425371222s)
-Analyzing contract: /home/matheus/Sapienza/SSA/lottery/Test14_NoUnexpectedRevert.sol:TestNoUnexpectedRevert
-[2026-12-11 21:44:53.68] [Worker 0] New coverage: 8606 instr, 3 contracts, 1 seqs in corpus
-[2026-12-11 21:44:53.68] [Worker 2] New coverage: 8606 instr, 3 contracts, 2 seqs in corpus
-[2026-12-11 21:44:53.68] [Worker 3] New coverage: 8606 instr, 3 contracts, 3 seqs in corpus
-[2026-12-11 21:44:53.69] [Worker 1] New coverage: 8606 instr, 3 contracts, 4 seqs in corpus
-[2026-12-11 21:44:53.74] [Worker 2] Test echidna_valid_calls_never_revert falsified!
-  Call sequence:
-TestNoUnexpectedRevert.complain(14,8) from: 0x0000000000000000000000000000000000030000 Time delay: 23616 seconds Block delay: 190
-TestNoUnexpectedRevert.complain(138,254) from: 0x0000000000000000000000000000000000010000 Time delay: 40461 seconds Block delay: 707
-TestNoUnexpectedRevert.revealHonest(2) from: 0x0000000000000000000000000000000000010000 Time delay: 17279 seconds Block delay: 463
-TestNoUnexpectedRevert.startLottery(255) from: 0x0000000000000000000000000000000000020000 Time delay: 2548 seconds Block delay: 516
-TestNoUnexpectedRevert.resolve(75,true,35510499616774345350305477174325186048676349742750584871101397319223933464256) from: 0x0000000000000000000000000000000000010000 Time delay: 255 seconds Block delay: 728
-TestNoUnexpectedRevert.startLottery(255) from: 0x0000000000000000000000000000000000010000 Time delay: 6698 seconds Block delay: 34
-TestNoUnexpectedRevert.resolve(255,false,4370001) from: 0x0000000000000000000000000000000000030000 Time delay: 25332 seconds Block delay: 827
-TestNoUnexpectedRevert.resolve(255,false,1524785991) from: 0x0000000000000000000000000000000000030000 Time delay: 21673 seconds Block delay: 127
-TestNoUnexpectedRevert.revealWrong(152,67102134237813321673231760039563350610231454762048720507898841951756129096513) from: 0x0000000000000000000000000000000000010000 Time delay: 26239 seconds Block delay: 45
-TestNoUnexpectedRevert.startLottery(83) from: 0x0000000000000000000000000000000000010000 Time delay: 16930 seconds Block delay: 15
-TestNoUnexpectedRevert.revealWrong(212,1524785992) from: 0x0000000000000000000000000000000000020000 Time delay: 40621 seconds Block delay: 764
-TestNoUnexpectedRevert.complain(14,8) from: 0x0000000000000000000000000000000000010000 Time delay: 19553 seconds Block delay: 161
-TestNoUnexpectedRevert.endLottery(173) from: 0x0000000000000000000000000000000000010000 Time delay: 27638 seconds Block delay: 652
-TestNoUnexpectedRevert.startLottery(255) from: 0x0000000000000000000000000000000000030000 Time delay: 5461 seconds Block delay: 764
-TestNoUnexpectedRevert.complain(14,8) from: 0x0000000000000000000000000000000000010000 Time delay: 21496 seconds Block delay: 561
-TestNoUnexpectedRevert.revealHonest(140) from: 0x0000000000000000000000000000000000020000 Time delay: 6699 seconds Block delay: 645
-TestNoUnexpectedRevert.resolve(157,false,4369999) from: 0x0000000000000000000000000000000000020000 Time delay: 32767 seconds Block delay: 7
-TestNoUnexpectedRevert.commitHonest(140,63183638130381635164170304707718851033746984006538435801690233151202974241440) from: 0x0000000000000000000000000000000000030000 Time delay: 29194 seconds Block delay: 731
-TestNoUnexpectedRevert.resolve(122,true,1524785993) from: 0x0000000000000000000000000000000000020000 Time delay: 5097 seconds Block delay: 645
-TestNoUnexpectedRevert.commitHonest(90,113587449105354043893335374235563077422357898842129306607348554131699914292277) from: 0x0000000000000000000000000000000000010000 Time delay: 34559 seconds Block delay: 255
-TestNoUnexpectedRevert.startLottery(255) from: 0x0000000000000000000000000000000000030000 Time delay: 146 seconds Block delay: 619
-TestNoUnexpectedRevert.startLottery(0) from: 0x0000000000000000000000000000000000020000 Time delay: 14235 seconds Block delay: 567
-TestNoUnexpectedRevert.resolve(255,true,48064364007050161924810678228391976161422885550282658016403602989026550215756) from: 0x0000000000000000000000000000000000030000 Time delay: 23774 seconds Block delay: 735
-TestNoUnexpectedRevert.commitHonest(255,36042246586439893377912258601784999974805748101140270949827781823400838541450) from: 0x0000000000000000000000000000000000010000 Time delay: 40621 seconds Block delay: 764
-TestNoUnexpectedRevert.startLottery(101) from: 0x0000000000000000000000000000000000030000 Time delay: 37722 seconds Block delay: 341
-TestNoUnexpectedRevert.resolve(255,true,4370001) from: 0x0000000000000000000000000000000000030000 Time delay: 9057 seconds Block delay: 270
-TestNoUnexpectedRevert.endLottery(173) from: 0x0000000000000000000000000000000000010000 Time delay: 18815 seconds Block delay: 218
-
-[2026-12-11 21:44:53.77] [Worker 2] New coverage: 8614 instr, 3 contracts, 5 seqs in corpus
-[2026-12-11 21:44:53.78] [Worker 1] Test limit reached. Stopping.
-[2026-12-11 21:44:53.78] [Worker 3] Test limit reached. Stopping.
-[2026-12-11 21:44:53.79] [Worker 0] Test limit reached. Stopping.
-[2026-12-11 21:45:58.46] [Worker 2] Test limit reached. Stopping.
-echidna_valid_calls_never_revert: failed!💥  
-  Call sequence:
-    TestNoUnexpectedRevert.complain(0,0)
-    TestNoUnexpectedRevert.startLottery(0)
-    *wait* Time delay: 58269 seconds Block delay: 2
-    TestNoUnexpectedRevert.revealWrong(0,0) Time delay: 36415 seconds Block delay: 12
-    TestNoUnexpectedRevert.complain(0,0) Time delay: 19114 seconds Block delay: 32
-    *wait* Time delay: 27606 seconds Block delay: 7
-    TestNoUnexpectedRevert.resolve(0,false,0) Time delay: 32767 seconds Block delay: 1
-    TestNoUnexpectedRevert.commitHonest(2,822595590804878271331788959676454306971257556000746465478228905872963982) Time delay: 29194 seconds Block delay: 66
-    *wait* Time delay: 5097 seconds Block delay: 2
-    TestNoUnexpectedRevert.commitHonest(0,293353881537007740247349515400220191146696014636175944622384586886779) Time delay: 34559 seconds Block delay: 11
-    TestNoUnexpectedRevert.resolve(2,true,41456965460018464925805802796775153078605061583922032099046992821963805050) Time delay: 16326 seconds Block delay: 13
-    TestNoUnexpectedRevert.resolve(45,true,553737)
-
-Traces: 
+[2026-12-12 12:14:08.98] Compiling `testes/Test14_NoUnexpectedRevert.sol`... WARNING: slither not found. Echidna uses Slither (https://github.com/crytic/slither) to perform source analysis, which makes fuzzing more effective. You should install it with 'pip3 install slither-analyzer --user'
+Done! (0.452839931s)
+Analyzing contract: /home/matheus/Sapienza/SSA/lottery/testes/Test14_NoUnexpectedRevert.sol:TestNoUnexpectedRevert
+[2026-12-12 12:14:09.70] [Worker 1] New coverage: 7834 instr, 3 contracts, 1 seqs in corpus
+[2026-12-12 12:14:09.70] [Worker 2] New coverage: 7834 instr, 3 contracts, 2 seqs in corpus
+[2026-12-12 12:14:09.71] [Worker 3] New coverage: 7834 instr, 3 contracts, 3 seqs in corpus
+[2026-12-12 12:14:09.71] [Worker 0] New coverage: 7834 instr, 3 contracts, 4 seqs in corpus
+[2026-12-12 12:14:09.88] [Worker 3] New coverage: 7999 instr, 3 contracts, 5 seqs in corpus
+[2026-12-12 12:14:09.94] [Worker 0] New coverage: 8135 instr, 3 contracts, 6 seqs in corpus
+[2026-12-12 12:14:10.00] [Worker 2] New coverage: 8138 instr, 3 contracts, 7 seqs in corpus
+[2026-12-12 12:14:10.12] [Worker 1] New coverage: 8141 instr, 3 contracts, 8 seqs in corpus
+[2026-12-12 12:14:10.23] [Worker 0] New coverage: 8171 instr, 3 contracts, 9 seqs in corpus
+[2026-12-12 12:14:10.48] [Worker 2] New coverage: 8174 instr, 3 contracts, 10 seqs in corpus
+[2026-12-12 12:14:10.76] [Worker 3] New coverage: 8283 instr, 3 contracts, 11 seqs in corpus
+[2026-12-12 12:14:12.81] [Worker 0] New coverage: 8633 instr, 3 contracts, 12 seqs in corpus
+[2026-12-12 12:14:16.77] [Worker 3] New coverage: 8642 instr, 3 contracts, 13 seqs in corpus
+[2026-12-12 12:14:16.88] [Worker 0] New coverage: 8699 instr, 3 contracts, 14 seqs in corpus
+[2026-12-12 12:14:18.39] [Worker 0] New coverage: 9182 instr, 3 contracts, 15 seqs in corpus
+[2026-12-12 12:14:21.06] [Worker 2] New coverage: 9185 instr, 3 contracts, 16 seqs in corpus
+[2026-12-12 12:14:55.63] [Worker 2] Test limit reached. Stopping.
+[2026-12-12 12:14:55.64] [Worker 0] Test limit reached. Stopping.
+[2026-12-12 12:14:55.68] [Worker 3] Test limit reached. Stopping.
+[2026-12-12 12:14:55.73] [Worker 1] Test limit reached. Stopping.
+echidna_valid_calls_never_revert: passing
 
 
-
-Unique instructions: 8614
+Unique instructions: 9185
 Unique codehashes: 3
-Corpus size: 5
-Seed: 5963333909028587841
-Total calls: 479
+Corpus size: 16
+Seed: 3141794108502421875
+Total calls: 200054
 

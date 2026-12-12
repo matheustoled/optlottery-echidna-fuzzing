@@ -1,22 +1,26 @@
-[2026-12-11 21:40:00.50] Compiling `Test04_CommitStored.sol`... WARNING: slither not found. Echidna uses Slither (https://github.com/crytic/slither) to perform source analysis, which makes fuzzing more effective. You should install it with 'pip3 install slither-analyzer --user'
-Done! (0.431253336s)
-Analyzing contract: /home/matheus/Sapienza/SSA/lottery/Test04_CommitStored.sol:TestCommitStored
-[2026-12-11 21:40:01.27] [Worker 3] New coverage: 8646 instr, 3 contracts, 1 seqs in corpus
-[2026-12-11 21:40:01.27] [Worker 1] New coverage: 8646 instr, 3 contracts, 2 seqs in corpus
-[2026-12-11 21:40:01.28] [Worker 2] New coverage: 8648 instr, 3 contracts, 3 seqs in corpus
-[2026-12-11 21:40:01.28] [Worker 0] New coverage: 8648 instr, 3 contracts, 4 seqs in corpus
-[2026-12-11 21:40:01.53] [Worker 1] New coverage: 8651 instr, 3 contracts, 5 seqs in corpus
-[2026-12-11 21:40:01.75] [Worker 2] New coverage: 8657 instr, 3 contracts, 6 seqs in corpus
-[2026-12-11 21:41:01.80] [Worker 1] Test limit reached. Stopping.
-[2026-12-11 21:41:02.29] [Worker 3] Test limit reached. Stopping.
-[2026-12-11 21:41:02.49] [Worker 2] Test limit reached. Stopping.
-[2026-12-11 21:41:02.61] [Worker 0] Test limit reached. Stopping.
+[2026-12-12 12:07:49.24] Compiling `testes/Test04_CommitStored.sol`... WARNING: slither not found. Echidna uses Slither (https://github.com/crytic/slither) to perform source analysis, which makes fuzzing more effective. You should install it with 'pip3 install slither-analyzer --user'
+Done! (0.426240149s)
+Analyzing contract: /home/matheus/Sapienza/SSA/lottery/testes/Test04_CommitStored.sol:TestCommitStored
+[2026-12-12 12:07:49.86] [Worker 3] New coverage: 8168 instr, 3 contracts, 1 seqs in corpus
+[2026-12-12 12:07:49.86] [Worker 1] New coverage: 8168 instr, 3 contracts, 2 seqs in corpus
+[2026-12-12 12:07:49.86] [Worker 0] New coverage: 8168 instr, 3 contracts, 3 seqs in corpus
+[2026-12-12 12:07:49.87] [Worker 2] New coverage: 8168 instr, 3 contracts, 4 seqs in corpus
+[2026-12-12 12:07:49.94] [Worker 0] New coverage: 8171 instr, 3 contracts, 5 seqs in corpus
+[2026-12-12 12:07:50.10] [Worker 3] New coverage: 8693 instr, 3 contracts, 6 seqs in corpus
+[2026-12-12 12:07:50.19] [Worker 2] New coverage: 8696 instr, 3 contracts, 7 seqs in corpus
+[2026-12-12 12:07:50.74] [Worker 0] New coverage: 8699 instr, 3 contracts, 8 seqs in corpus
+[2026-12-12 12:07:54.43] [Worker 0] New coverage: 9182 instr, 3 contracts, 9 seqs in corpus
+[2026-12-12 12:07:59.53] [Worker 2] New coverage: 9185 instr, 3 contracts, 10 seqs in corpus
+[2026-12-12 12:08:28.64] [Worker 0] Test limit reached. Stopping.
+[2026-12-12 12:08:28.69] [Worker 1] Test limit reached. Stopping.
+[2026-12-12 12:08:28.76] [Worker 3] Test limit reached. Stopping.
+[2026-12-12 12:08:28.82] [Worker 2] Test limit reached. Stopping.
 echidna_commit_stored: passing
 
 
-Unique instructions: 8657
+Unique instructions: 9185
 Unique codehashes: 3
-Corpus size: 6
-Seed: 8397689293698104584
-Total calls: 200142
+Corpus size: 10
+Seed: 7585684781166605121
+Total calls: 200131
 
